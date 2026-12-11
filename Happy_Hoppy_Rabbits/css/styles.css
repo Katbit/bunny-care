@@ -1,0 +1,395 @@
+/* Apply border-box sizing to all elements */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* ========================================
+   BASE TYPOGRAPHY AND PAGE COLORS
+   ======================================== */
+
+body {
+    margin: 0;
+    background: #faf8f1;
+    color: #293b32;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.65;
+}
+
+
+/* Hyperlink styling */
+
+a {
+    color: #315c46;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+
+/* Keyboard accessibility */
+
+a:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #a65e69;
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   HEADER AND WEBSITE BRANDING
+   ======================================== */
+
+header {
+    background: #fffdf7;
+    border-bottom: 1px solid #d9e0d0;
+}
+
+.brand {
+    text-align: center;
+    padding: 24px 12px;
+}
+
+.brand a {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.brand span {
+    display: block;
+    color: #596d5b;
+    font-size: 0.9rem;
+}
+
+
+/* ========================================
+   UNORDERED NAVIGATION LISTS
+   ======================================== */
+
+/* Main navigation and footer navigation */
+
+.primary ul,
+.footer-nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 0;
+    padding: 10px;
+}
+
+
+/* Main navigation hyperlinks */
+
+.primary a {
+    display: block;
+    padding: 8px 13px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+
+/* Highlight current page and mouse hover */
+
+.primary a[aria-current],
+.primary a:hover {
+    background: #315c46;
+    color: white;
+}
+
+
+/* ========================================
+   PAGE INTRODUCTION
+   ======================================== */
+
+/* Background color and background image */
+
+.intro {
+    background-color: #e9efe0;
+    background-image: url("../images/pattern.svg");
+    text-align: center;
+    padding: 48px 20px;
+}
+
+.eyebrow {
+    letter-spacing: 3px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #52725a;
+}
+
+
+/* ========================================
+   HEADINGS AND FONT STYLING
+   ======================================== */
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, serif;
+    line-height: 1.2;
+    color: #294b38;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 12px 0;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+.intro p {
+    max-width: 650px;
+    margin: 12px auto;
+}
+
+
+/* ========================================
+   MAIN CONTENT LAYOUT
+   ======================================== */
+
+.content {
+    max-width: 1050px;
+    margin: auto;
+    padding: 32px 24px 48px;
+}
+
+
+/* Two-column layout using CSS Grid */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+
+/* Image styling */
+
+.hero img,
+.card img {
+    width: 100%;
+    display: block;
+    border-radius: 16px;
+}
+
+
+/* Button-style hyperlink */
+
+.button {
+    display: inline-block;
+    background: #315c46;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+
+/* ========================================
+   CONTENT CARDS
+   ======================================== */
+
+/* Three-column grid */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+/* Individual card styling */
+
+.card {
+    background: white;
+    padding: 15px;
+    border: 1px solid #d9e0d0;
+    border-radius: 16px;
+}
+
+.card h3 {
+    margin-bottom: 4px;
+}
+
+
+/* ========================================
+   TEXT ALIGNMENT
+   ======================================== */
+
+.center {
+    text-align: center;
+}
+
+.right {
+    text-align: right;
+}
+
+
+/* ========================================
+   ORDERED NAVIGATION LIST
+   ======================================== */
+
+.steps ol {
+    padding: 15px 40px;
+    background: #f6e4e4;
+    border-radius: 12px;
+}
+
+.steps li {
+    padding: 5px;
+}
+
+
+/* ========================================
+   FEATURE IMAGE
+   ======================================== */
+
+.feature {
+    width: 240px;
+    max-width: 100%;
+    float: right;
+    margin: 0 0 20px 20px;
+}
+
+
+/* ========================================
+   FEEDING TABLE
+   ======================================== */
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+    clear: both;
+}
+
+
+/* Table caption */
+
+caption {
+    text-align: left;
+    font-weight: bold;
+    padding: 10px 0;
+}
+
+
+/* Table cells and headings */
+
+th,
+td {
+    border: 1px solid #cbd8c6;
+    padding: 12px;
+    text-align: left;
+}
+
+
+/* Table header colors */
+
+th {
+    background: #315c46;
+    color: white;
+}
+
+
+/* Alternating table row colors */
+
+tbody tr:nth-child(even) {
+    background: #edf2e8;
+}
+
+
+/* ========================================
+   EMBEDDED AUDIO AND MULTIMEDIA
+   ======================================== */
+
+.audio {
+    background: #e9efe0;
+    border-radius: 14px;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.audio h2 {
+    margin-top: 0;
+}
+
+audio {
+    width: 100%;
+    max-width: 480px;
+}
+
+
+/* Expandable transcript */
+
+summary {
+    cursor: pointer;
+}
+
+
+/* ========================================
+   EXTERNAL RESOURCE LINKS
+   ======================================== */
+
+.resources li {
+    margin: 12px 0;
+}
+
+
+/* ========================================
+   FOOTER
+   ======================================== */
+
+footer {
+    background: #294b38;
+    color: #fff;
+    text-align: center;
+    padding: 22px 12px;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #fff;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+
+/* ========================================
+   RESPONSIVE WEB DESIGN
+   ======================================== */
+
+/* Adjust the layout for smaller screens */
+
+@media (max-width: 650px) {
+
+    .hero,
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .feature {
+        float: none;
+        margin: 0;
+    }
+
+    .primary a {
+        padding: 6px 8px;
+    }
+
+    th,
+    td {
+        padding: 7px;
+    }
+
+}
